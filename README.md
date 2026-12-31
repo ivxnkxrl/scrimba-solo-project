@@ -1,10 +1,8 @@
 # Scrimba-Project
----
 A collection of solo projects completed throughout my learning journey on [Scrimba](https://scrimba.com).
 This repository documents my progress, build my programming fundamentals, and showcases my development skills.
 
 ## Objectives
----
 - Build my programming fundamentals.
 - Apply concepts learned from [Scrimba](https://scrimba.com) courses.
 - Improve my problem-solving skills.
@@ -12,7 +10,6 @@ This repository documents my progress, build my programming fundamentals, and sh
 - Track my progress as an aspiring full-stack developer.
 
 ## Project Progress Tracker
----
 | No. | Course | Project | Status | Date Completed |
 | --- | --- | --- | --- | --- |
 | 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css) | [The Daily Dribble Newsletter]() | Not Started |   |
@@ -33,9 +30,7 @@ This repository documents my progress, build my programming fundamentals, and sh
 additional technologies will be added as I progress through the courses.
 
 ## Learning Resources
----
 - [Scrimba](https://scrimba.com)
 
 ## About
----
 This repository serves as a record of my learning journey toward becoming full-stack developer, one project at a time.
