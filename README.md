@@ -10,17 +10,12 @@ This repository documents my progress, build my programming fundamentals, and sh
 - Track my progress as an aspiring full-stack developer.
 
 ## Project Progress Tracker
-| No. | Course | Project | Status | Date Completed |
+| No. | Course | Project | Date Started | Date Completed |
 | --- | --- | --- | --- | --- |
 | 01 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css) | [The Daily Dribble Newsletter]() | Not Started |   |
 | 02 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css) | [Amazon Product Page]() | Not Started |   |
 | 03 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css) | [Web Agency Hero]() | Not Started |   |
 | 04 | [Learn HTML and CSS](https://scrimba.com/learn-html-and-css) | [Hometown Homepage]() | Not Started |   |
-
-### Status Legend
-- ⚪ Not Started
-- 🟡 In Progress
-- 🟢 Completed
 
 ## Current Technologies
 - HTML
