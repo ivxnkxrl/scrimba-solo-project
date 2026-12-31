@@ -23,7 +23,6 @@ This repository documents my progress, build my programming fundamentals, and sh
 - 🟢 Completed
 
 ## Current Technologies
----
 - HTML
 - CSS
 
