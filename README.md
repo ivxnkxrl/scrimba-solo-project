@@ -1,4 +1,4 @@
-# Scrimba-Project
+# Scrimba Solo Project
 A collection of solo projects completed throughout my learning journey on [Scrimba](https://scrimba.com).
 This repository documents my progress, build my programming fundamentals, and showcases my development skills.
 
